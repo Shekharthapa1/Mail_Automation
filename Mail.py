@@ -11,7 +11,7 @@ import time
 EXCEL_FILE = r"D:\MailAutomationSystem\HrData.xlsx"
 ATTACHMENT_PATH = r"D:\MailAutomationSystem\DAResumeS_P.pdf"
 SENDER_EMAIL = "thapashekhar7999@gmail.com"
-SENDER_PASSWORD = "cbbqgrwxvotobcyu"  # App Password; generate in Google settings
+SENDER_PASSWORD = "cbbqgrwxvoXXXXX"  # App Password; generate in Google settings
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 465
 EMAIL_SUBJECT = "Application for Data Analyst Position at {Company}"
